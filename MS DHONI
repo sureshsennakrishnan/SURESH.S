@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <div id=container>
+        <div id="profilepic">
+          <img src="https://sgas.in/cdn/shop/collections/MSD_1_1.jpg?v=1722980330" alt="" />
+          <p>MS DHONI</p>
+
+         <p>INDIAN CRICKETER</p>
+        </div>
+          
+        <div id="profiledetails">
+          <P>NAME:M.S.DHONI</p>
+#container{
+  height:550px;
+  width:auto;
+  border:1px solid;
+  display:flex;
+  border-radius:15px;
+  background-image:linear-gradient(to right,pink,blue);
+  gap: 20px;
+}
+#profilepic{
+  height:325px;
+  width:250px;
+  border:1px solid;
+  margin-top:10px;
+  margin-left:30px;
+  border-radius:15px;
+  background: white;
+  text-align:center;
+}
+#profiledetails{
+  height:325px;
+  width:250px;
+  border:1px solid;
+  margin-top:10px;
+  margin-left:30px;
+  border-radius:15px;
+    background: white;
+    text-align:center
+}
+img{
+  height:120px
+}
+
+
+          <p>AGE:45</p>
+          <P>MOBILE NUMBER:8220356377</p>
+
+          <P>EMAIL ADDRESS:Dhoni77@email.com</p>
+
+          
+        </div>
+        
+  </body>
+</html>
